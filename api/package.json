@@ -61,13 +61,13 @@
     "@types/multer": "^1.4.7",
     "@types/node": "^20.1.4",
     "@types/q": "^1.5.5",
-    "@typescript-eslint/eslint-plugin": "^6.0.0",
-    "@typescript-eslint/parser": "^6.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "dotenv": "^16.0.3",
-    "eslint": "^8.45.0",
+    "eslint": "^10.17.0",
     "prettier": "^2.8.8",
-    "rimraf": "^5.0.1",
-    "shx": "^0.3.4",
+    "rimraf": "^6.1.4",
+    "shx": "^0.4.0",
     "supertest": "^6.3.3",
     "typescript": "^5.0.4"
   }
